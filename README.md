@@ -16,7 +16,7 @@ Heat-aware shaded routing, relief stops, and multilingual voice/AI safety guidan
   - `mawamaps-subscribe/` — Rider email/SMS alert subscription handler via Amazon SNS.
   - `mawamaps-daily-heat-alert/` — Scheduled daily 6 PM heat forecast alert dispatcher.
 - `infra/` — Least-privilege S3 bucket policy restricting CloudFront OAC read access to public web assets (`index.html`, `data/*`, `audio/*`).
-- `pipeline/` — Geospatial data-processing pipeline (`Campus_to_cloud.ipynb` / `.py`) for Landsat/Sentinel LST & NDVI composite generation, Pyrosm/OSM relief stop extraction, and waiting-cluster vulnerability scoring across the Hyderabad urban core (`lon 78.25–78.65`, `lat 17.25–17.60`).
+- `pipeline/` — Geospatial data-processing pipeline (`Campus_to_cloud.ipynb` / `.py`) for Landsat/Sentinel LST & NDVI composite generation, Pyrosm/OSM relief stop extraction, and waiting-cluster vulnerability scoring across the Hyderabad urban core.
 - `docs/` — 22-corridor routing validation table (`validation_table.csv`), system architecture diagram, app screenshots, Idea Brief, and Build Summary.
 ## Documentation
 * [Idea Brief](docs/Idea_Brief.pdf) — Problem statement, heat/shade routing approach, measured impact across 22 Hyderabad corridors, and limitations.

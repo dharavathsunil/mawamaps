@@ -20,4 +20,4 @@ Heat-aware shaded routing, relief stops, and multilingual voice/AI safety guidan
 - `docs/` — 22-corridor routing validation table (`validation_table.csv`), system architecture diagram, app screenshots, Idea Brief, and Build Summary.
 ## Documentation
 * [Idea Brief](docs/Idea_Brief.pdf) — Problem statement, heat/shade routing approach, measured impact across 22 Hyderabad corridors, and limitations.
-* [Build Summary](docs/Build_Summary.pdf) — Data pipeline steps, serverless AWS architecture, design trade-offs, and UI overview.
+* [Build Summary](docs/Build_Summary.pdf) — Data pipeline steps, serverless AWS architecture, design trade-offs, and UI interface overview.

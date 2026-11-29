@@ -1,0 +1,67 @@
+pair,option,same_as,minutes,km,shade_pct,extra_min,extra_km,shade_gain,lst_drop,differs
+Gachibowli -> Madhapur,fastest,,8.89,7.19,26.3,0.0,0.0,0.0,0.0,False
+Gachibowli -> Madhapur,balanced,,9.29,8.31,39.2,0.4,1.12,12.9,0.2,True
+Gachibowli -> Madhapur,shadiest,,9.36,8.36,42.5,0.47,1.17,16.2,0.19,True
+Kukatpally -> Ameerpet (9km),fastest,,9.25,9.18,4.3,0.0,0.0,0.0,0.0,False
+Kukatpally -> Ameerpet (9km),balanced,,9.51,8.73,5.6,0.26,-0.45,1.3,0.05,True
+Kukatpally -> Ameerpet (9km),shadiest,,9.71,8.95,11.3,0.46,-0.23,7.0,0.12,True
+Secunderabad -> Begumpet,fastest,,4.53,4.16,21.9,0.0,0.0,0.0,0.0,False
+Secunderabad -> Begumpet,balanced,,4.58,4.17,21.8,0.05,0.01,-0.1,0.16,True
+Secunderabad -> Begumpet,shadiest,balanced,4.58,4.17,21.8,0.05,0.01,-0.1,0.16,True
+Banjara Hills -> Mehdipatnam,fastest,,4.77,4.39,25.6,0.0,0.0,0.0,0.0,False
+Banjara Hills -> Mehdipatnam,balanced,fastest,4.77,4.39,25.6,0.0,0.0,0.0,0.0,False
+Banjara Hills -> Mehdipatnam,shadiest,,5.11,4.65,32.1,0.34,0.26,6.5,0.15,True
+LB Nagar -> Dilsukhnagar,fastest,,7.51,7.46,2.4,0.0,0.0,0.0,0.0,False
+LB Nagar -> Dilsukhnagar,balanced,,8.21,6.55,5.5,0.7,-0.91,3.1,0.35,True
+LB Nagar -> Dilsukhnagar,shadiest,,9.15,6.53,11.4,1.64,-0.93,9.0,0.55,True
+Kondapur -> Jubilee Hills (9km),fastest,,7.99,7.11,20.7,0.0,0.0,0.0,0.0,False
+Kondapur -> Jubilee Hills (9km),balanced,fastest,7.99,7.11,20.7,0.0,0.0,0.0,0.0,False
+Kondapur -> Jubilee Hills (9km),shadiest,,9.26,7.24,32.6,1.27,0.13,11.9,0.27,True
+Uppal -> Tarnaka,fastest,,6.91,5.89,29.2,0.0,0.0,0.0,0.0,False
+Uppal -> Tarnaka,balanced,,7.21,5.01,46.8,0.3,-0.88,17.6,0.36,True
+Uppal -> Tarnaka,shadiest,balanced,7.21,5.01,46.8,0.3,-0.88,17.6,0.36,True
+Miyapur -> Kondapur (8km),fastest,,7.03,6.06,17.0,0.0,0.0,0.0,0.0,False
+Miyapur -> Kondapur (8km),balanced,,7.79,5.23,23.5,0.76,-0.83,6.5,0.51,True
+Miyapur -> Kondapur (8km),shadiest,,7.94,5.31,27.1,0.91,-0.75,10.1,0.54,True
+Charminar -> Abids,fastest,,6.86,5.11,18.7,0.0,0.0,0.0,0.0,False
+Charminar -> Abids,balanced,fastest,6.86,5.11,18.7,0.0,0.0,0.0,0.0,False
+Charminar -> Abids,shadiest,,8.8,6.47,52.8,1.94,1.36,34.1,0.64,True
+Abids -> Himayatnagar,fastest,,4.56,4.19,31.9,0.0,0.0,0.0,0.0,False
+Abids -> Himayatnagar,balanced,fastest,4.56,4.19,31.9,0.0,0.0,0.0,0.0,False
+Abids -> Himayatnagar,shadiest,fastest,4.56,4.19,31.9,0.0,0.0,0.0,0.0,False
+Ameerpet -> Panjagutta,fastest,,3.05,2.45,15.7,0.0,0.0,0.0,0.0,False
+Ameerpet -> Panjagutta,balanced,fastest,3.05,2.45,15.7,0.0,0.0,0.0,0.0,False
+Ameerpet -> Panjagutta,shadiest,,3.38,2.48,26.8,0.33,0.03,11.1,0.07,True
+Hitec City -> Kondapur,fastest,,5.88,4.47,27.7,0.0,0.0,0.0,0.0,False
+Hitec City -> Kondapur,balanced,fastest,5.88,4.47,27.7,0.0,0.0,0.0,0.0,False
+Hitec City -> Kondapur,shadiest,,5.98,4.43,31.4,0.1,-0.04,3.7,0.0,True
+Manikonda -> Gachibowli,fastest,,11.11,8.33,32.3,0.0,0.0,0.0,0.0,False
+Manikonda -> Gachibowli,balanced,,11.47,8.32,35.1,0.36,-0.01,2.8,0.32,True
+Manikonda -> Gachibowli,shadiest,balanced,11.47,8.32,35.1,0.36,-0.01,2.8,0.32,True
+Tolichowki -> Banjara Hills,fastest,,7.37,6.16,33.3,0.0,0.0,0.0,0.0,False
+Tolichowki -> Banjara Hills,balanced,fastest,7.37,6.16,33.3,0.0,0.0,0.0,0.0,False
+Tolichowki -> Banjara Hills,shadiest,fastest,7.37,6.16,33.3,0.0,0.0,0.0,0.0,False
+Attapur -> Mehdipatnam,fastest,,7.53,5.72,60.1,0.0,0.0,0.0,0.0,False
+Attapur -> Mehdipatnam,balanced,fastest,7.53,5.72,60.1,0.0,0.0,0.0,0.0,False
+Attapur -> Mehdipatnam,shadiest,fastest,7.53,5.72,60.1,0.0,0.0,0.0,0.0,False
+Malakpet -> Koti,fastest,,5.41,3.83,32.8,0.0,0.0,0.0,0.0,False
+Malakpet -> Koti,balanced,,5.87,3.98,44.5,0.46,0.15,11.7,0.82,True
+Malakpet -> Koti,shadiest,balanced,5.87,3.98,44.5,0.46,0.15,11.7,0.82,True
+Nampally -> Lakdikapul,fastest,,3.01,2.87,47.9,0.0,0.0,0.0,0.0,False
+Nampally -> Lakdikapul,balanced,fastest,3.01,2.87,47.9,0.0,0.0,0.0,0.0,False
+Nampally -> Lakdikapul,shadiest,fastest,3.01,2.87,47.9,0.0,0.0,0.0,0.0,False
+Somajiguda -> Khairatabad,fastest,,2.16,1.7,50.4,0.0,0.0,0.0,0.0,False
+Somajiguda -> Khairatabad,balanced,fastest,2.16,1.7,50.4,0.0,0.0,0.0,0.0,False
+Somajiguda -> Khairatabad,shadiest,fastest,2.16,1.7,50.4,0.0,0.0,0.0,0.0,False
+ECIL -> Tarnaka,fastest,,8.1,7.21,52.2,0.0,0.0,0.0,0.0,False
+ECIL -> Tarnaka,balanced,,8.11,7.21,52.2,0.01,0.0,0.0,0.01,True
+ECIL -> Tarnaka,shadiest,,8.39,7.21,53.5,0.29,0.0,1.3,0.08,True
+Malkajgiri -> Secunderabad,fastest,,8.93,5.6,62.7,0.0,0.0,0.0,0.0,False
+Malkajgiri -> Secunderabad,balanced,,9.15,5.89,59.8,0.22,0.29,-2.9,0.63,True
+Malkajgiri -> Secunderabad,shadiest,balanced,9.15,5.89,59.8,0.22,0.29,-2.9,0.63,True
+Bowenpally -> Begumpet,fastest,,6.98,6.31,32.2,0.0,0.0,0.0,0.0,False
+Bowenpally -> Begumpet,balanced,,6.99,6.31,33.2,0.01,0.0,1.0,0.0,True
+Bowenpally -> Begumpet,shadiest,balanced,6.99,6.31,33.2,0.01,0.0,1.0,0.0,True
+KPHB -> JNTU,fastest,,2.06,1.66,54.0,0.0,0.0,0.0,0.0,False
+KPHB -> JNTU,balanced,fastest,2.06,1.66,54.0,0.0,0.0,0.0,0.0,False
+KPHB -> JNTU,shadiest,fastest,2.06,1.66,54.0,0.0,0.0,0.0,0.0,False
